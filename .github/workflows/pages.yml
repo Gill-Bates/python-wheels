@@ -1,5 +1,6 @@
 # .github/workflows/pages.yml
-# Purpose: generate and deploy the PEP 503 simple wheel index from inventory.json.
+# Purpose: generate and deploy the PEP 503 simple wheel index from inventory.json,
+# then automatically prune releases older than the newest 5 versions per package.
 name: Deploy Pages
 run-name: pages-${{ github.run_number }}
 on:
@@ -17,6 +18,9 @@ jobs:
     name: Build simple index
     runs-on: ubuntu-26.04
     timeout-minutes: 5
+    outputs:
+      has_pruned: ${{ steps.retention.outputs.has_pruned }}
+      sync_needed: ${{ steps.sync_check.outputs.needed }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -24,6 +28,25 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.14'
+      - id: retention
+        name: Check wheel retention policy
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+        run: python3 -m tools.retention --check
+      - id: sync_check
+        name: Check whether inventory or README needs sync
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          HAS_PRUNED: ${{ steps.retention.outputs.has_pruned }}
+        run: |
+          set -euo pipefail
+          readme_state="$(python3 -m tools.update_readme --check)"
+          echo "$readme_state"
+          if [[ "$HAS_PRUNED" == "true" || "$readme_state" == "readme: outdated" ]]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Generate PEP 503 simple index
         env:
           PYTHONPATH: ${{ github.workspace }}
@@ -47,3 +70,45 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+  prune:
+    name: Prune releases and update README
+    needs: [build, deploy]
+    if: >-
+      github.event_name == 'push'
+      && github.ref == 'refs/heads/main'
+      && needs.build.outputs.sync_needed == 'true'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+      - name: Delete pruned release assets and update inventory.json
+        if: needs.build.outputs.has_pruned == 'true'
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 -m tools.retention --apply
+      - name: Update README package table
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+        run: python3 -m tools.update_readme
+      - name: Commit updated inventory and README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- inventory.json README.md; then
+            exit 0
+          fi
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          printf '::add-mask::%s\n' "$auth"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'chore: sync wheel inventory and README [skip ci]' -- inventory.json README.md
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth}" push origin HEAD:refs/heads/main

@@ -8,7 +8,7 @@ import pathlib
 import shutil
 import sys
 
-from tools import generate_index
+from tools import generate_index, retention
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -20,14 +20,15 @@ def build_site(
     items = json.loads((root / "inventory.json").read_text(encoding="utf-8"))
     if not isinstance(items, list):
         raise TypeError("inventory.json must be a JSON array")
-    if not items:
+    kept, _ = retention.partition_inventory(items)
+    if not kept:
         pages = {
             "simple/index.html": (
                 "<!DOCTYPE html>\n<html><head><title>Simple index</title></head><body>\n</body></html>\n"
             )
         }
     else:
-        pages = generate_index.render(items)
+        pages = generate_index.render(kept)
     if target_dir.exists():
         shutil.rmtree(target_dir)
     target_dir.mkdir(parents=True)

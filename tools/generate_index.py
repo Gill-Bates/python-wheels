@@ -51,8 +51,15 @@ def render(inventory: object) -> dict[str, str]:
             "sha256",
             "requires_python",
             "yanked",
+            "summary",
         }:
             raise ValueError("invalid inventory item")
+        summary = item.get("summary")
+        if summary is not None and (
+            not isinstance(summary, str)
+            or any(ord(char) < 32 or ord(char) == 127 for char in summary)
+        ):
+            raise ValueError("invalid summary metadata")
         name = normalize(item.get("name"))
         filename, url, digest, python = (
             item.get(k) for k in ("filename", "url", "sha256", "requires_python")

@@ -1,15 +1,30 @@
-# Gill-Bates Python Wheels
+<h1 align="center">Gill-Bates Python Wheels</h1>
 
-Public PEP 503 package index hosting compiled, stripped Linux `cp314` `manylinux_2_28` (`x86_64` and `aarch64`) wheels.
-Wheels are stored as immutable GitHub Release assets; Git history holds only the approved `inventory.json` and the index generator.
+<h3 align="center">Public PEP 503 index for compiled Linux cp314 manylinux_2_28 wheels.</h3>
 
-## Index URL
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-cp314-3776AB?logo=python&logoColor=white" alt="Python cp314">
+  <img src="https://img.shields.io/badge/Platform-manylinux__2__28%20x86__64%20%7C%20aarch64-lightgrey?logo=linux&logoColor=white" alt="Platform">
+</p>
+<p align="center">
+  <a href="https://gill-bates.github.io/python-wheels/simple/"><img src="https://img.shields.io/badge/PEP%20503%20Index-168B75?style=for-the-badge&logo=pypi&logoColor=white" alt="PEP 503 Index"></a>
+  <a href="https://github.com/Gill-Bates/python-wheels/releases"><img src="https://img.shields.io/badge/Releases-34495E?style=for-the-badge&logo=github&logoColor=white" alt="Releases"></a>
+</p>
 
-```text
-https://gill-bates.github.io/python-wheels/simple/
-```
+Consume-only wheel store populated automatically by the private release pipeline (`ci-<run_id>` GitHub Release assets). Git history holds only `inventory.json`, the index generator and the retention workflow.
 
-## Usage with `uv`
+- **Index URL:** `https://gill-bates.github.io/python-wheels/simple/`
+- **Retention:** Automatic — latest **5 versions** per package (newest + 4 previous); publishing a 6th prunes the oldest from the index, `inventory.json` and releases.
+
+## Packages
+
+<!-- PACKAGES:START -->
+_No packages published yet._
+<!-- PACKAGES:END -->
+
+## Usage
+
+### `uv`
 
 Bind every direct and transitive `gillbates-*` package explicitly to this index:
 
@@ -23,10 +38,16 @@ explicit = true
 gillbates-<name> = { index = "gillbates" }
 ```
 
-## Usage with `pip`
+### `pip`
 
-Use hash-pinned requirements (`--require-hashes`) with the index URL to prevent dependency confusion.
+Use `--require-hashes` with the index URL to prevent dependency confusion.
 
 ## License
 
-Each wheel carries its own license metadata and license file. Proprietary distributions are subject to the terms bundled inside the wheel.
+Each wheel carries its own license metadata and file. Proprietary distributions follow the terms bundled inside the wheel.
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/tnsteinerx">
+    <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20beer&emoji=%F0%9F%8D%BA&slug=tnsteinerx&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy Me A Coffee">
+  </a>
+</p>

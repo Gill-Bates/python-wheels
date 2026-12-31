@@ -1,19 +1,19 @@
-# .github/workflows/wheel.yml
+# .github/workflows/wheels.yml
 # Purpose: generate and deploy the PEP 503 simple wheel index from inventory.json,
 # then automatically prune releases older than the newest 5 versions per package.
-name: Deploy Pages
-run-name: pages-${{ github.run_number }}
+name: Deploy Wheels
+run-name: wheels-${{ github.run_number }}
 on:
   push:
     branches: [main]
-    paths: ['inventory.json', 'tools/**', '.nojekyll', '.github/workflows/wheel.yml']
+    paths: ['inventory.json', 'tools/**', '.nojekyll', '.github/workflows/wheels.yml']
   workflow_dispatch:
 env:
   PYTHON_VERSION: '3.14'
 permissions:
   contents: read
 concurrency:
-  group: pages
+  group: wheels
   cancel-in-progress: false
 jobs:
   build:
@@ -59,7 +59,7 @@ jobs:
           path: _site
           include-hidden-files: 'true'
   deploy:
-    name: Deploy Pages
+    name: Deploy Wheels
     needs: [build]
     runs-on: ubuntu-26.04
     timeout-minutes: 5

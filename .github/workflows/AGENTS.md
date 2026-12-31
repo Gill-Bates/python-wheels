@@ -3,12 +3,12 @@
 # workflows
 
 ## Purpose
-GitHub Actions workflow (`pages.yml`) that builds and deploys the PEP 503 simple index, then prunes superseded release assets and syncs `inventory.json` and `README.md`.
+GitHub Actions workflow (`wheel.yml`) that builds and deploys the PEP 503 simple index, then prunes superseded release assets and syncs `inventory.json` and `README.md`.
 
 ## Key Files
 | File | Description |
 |------|-------------|
-| `pages.yml` | Runs on `push` to `main` (`inventory.json`, `tools/**`, `.nojekyll`, `pages.yml`) and `workflow_dispatch`. Job order: `build` (retention check, README check, `_site` build, upload Pages artifact) → `deploy` (GitHub Pages) → `prune` (only on `main` push when `has_pruned` or README outdated: deletes pruned assets/empty unreferenced releases, updates `README.md`, pushes `[skip ci]`). |
+| `wheel.yml` | Runs on `push` to `main` (`inventory.json`, `tools/**`, `.nojekyll`, `wheel.yml`) and `workflow_dispatch`. Job order: `build` (retention check, README check, `_site` build, upload Pages artifact) → `deploy` (GitHub Pages) → `prune` (only on `main` push when `has_pruned` or README outdated: deletes pruned assets/empty unreferenced releases, updates `README.md`, pushes `[skip ci]`). |
 
 ## For AI Agents
 

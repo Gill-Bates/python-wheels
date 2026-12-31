@@ -8,10 +8,10 @@ GitHub Actions automation for deploying the PEP 503 wheel index to GitHub Pages 
 ## Subdirectories
 | Directory | Purpose |
 |-----------|---------|
-| `workflows/` | `pages.yml` (build → deploy → prune & README sync); see `workflows/AGENTS.md` |
+| `workflows/` | `wheel.yml` (build → deploy → prune & README sync); see `workflows/AGENTS.md` |
 
 ## For AI Agents
 
 ### Working In This Directory
 - Keep write permissions isolated to the job that needs them (`pages: write` on `deploy`, `contents: write` on `prune`).
-- Maintain `[skip ci]` on automated bot commits so `pages.yml` cannot loop.
+- Maintain `[skip ci]` on automated bot commits so `wheel.yml` cannot loop.

@@ -19,7 +19,31 @@ Consume-only wheel store populated automatically by the private release pipeline
 ## Packages
 
 <!-- PACKAGES:START -->
-_No packages published yet._
+| Name | Version | Purpose |
+| --- | --- | --- |
+| [`gillbates-acme-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-acme-client/) | ![v0.1.1](https://img.shields.io/badge/v0.1.1-168B75?style=flat-square) | — |
+| [`gillbates-auth-toolkit`](https://gill-bates.github.io/python-wheels/simple/gillbates-auth-toolkit/) | ![v0.3.9](https://img.shields.io/badge/v0.3.9-168B75?style=flat-square) | — |
+| [`gillbates-caddy2-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-caddy2-client/) | ![v0.2.3](https://img.shields.io/badge/v0.2.3-168B75?style=flat-square) | — |
+| [`gillbates-ci-toolkit`](https://gill-bates.github.io/python-wheels/simple/gillbates-ci-toolkit/) | ![v0.2.1](https://img.shields.io/badge/v0.2.1-168B75?style=flat-square) | — |
+| [`gillbates-country-flags`](https://gill-bates.github.io/python-wheels/simple/gillbates-country-flags/) | ![v0.6.4](https://img.shields.io/badge/v0.6.4-168B75?style=flat-square) | — |
+| [`gillbates-crowdsec-lapi-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-crowdsec-lapi-client/) | ![v0.4.2](https://img.shields.io/badge/v0.4.2-168B75?style=flat-square) | — |
+| [`gillbates-fritzbox-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-fritzbox-client/) | ![v0.6.1](https://img.shields.io/badge/v0.6.1-168B75?style=flat-square) | — |
+| [`gillbates-geoip`](https://gill-bates.github.io/python-wheels/simple/gillbates-geoip/) | ![v0.17.1](https://img.shields.io/badge/v0.17.1-168B75?style=flat-square) | — |
+| [`gillbates-github-release-checker`](https://gill-bates.github.io/python-wheels/simple/gillbates-github-release-checker/) | ![v0.3.6](https://img.shields.io/badge/v0.3.6-168B75?style=flat-square) | — |
+| [`gillbates-hardware-governor`](https://gill-bates.github.io/python-wheels/simple/gillbates-hardware-governor/) | ![v0.1.1](https://img.shields.io/badge/v0.1.1-168B75?style=flat-square) | — |
+| [`gillbates-influxdb-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-influxdb-client/) | ![v0.18.1](https://img.shields.io/badge/v0.18.1-168B75?style=flat-square) | — |
+| [`gillbates-lalal-ai`](https://gill-bates.github.io/python-wheels/simple/gillbates-lalal-ai/) | ![v0.1.3](https://img.shields.io/badge/v0.1.3-168B75?style=flat-square) | — |
+| [`gillbates-logging`](https://gill-bates.github.io/python-wheels/simple/gillbates-logging/) | ![v0.18.1](https://img.shields.io/badge/v0.18.1-168B75?style=flat-square) | — |
+| [`gillbates-public-ip`](https://gill-bates.github.io/python-wheels/simple/gillbates-public-ip/) | ![v0.14.3](https://img.shields.io/badge/v0.14.3-168B75?style=flat-square) | — |
+| [`gillbates-questdb-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-questdb-client/) | ![v0.22.1](https://img.shields.io/badge/v0.22.1-168B75?style=flat-square) | — |
+| [`gillbates-rct-history`](https://gill-bates.github.io/python-wheels/simple/gillbates-rct-history/) | ![v0.5.2](https://img.shields.io/badge/v0.5.2-168B75?style=flat-square) | — |
+| [`gillbates-rct-protocol`](https://gill-bates.github.io/python-wheels/simple/gillbates-rct-protocol/) | ![v0.7.3](https://img.shields.io/badge/v0.7.3-168B75?style=flat-square) | — |
+| [`gillbates-shutdown-handler`](https://gill-bates.github.io/python-wheels/simple/gillbates-shutdown-handler/) | ![v0.15.4](https://img.shields.io/badge/v0.15.4-168B75?style=flat-square) | — |
+| [`gillbates-smtp-client`](https://gill-bates.github.io/python-wheels/simple/gillbates-smtp-client/) | ![v0.15.1](https://img.shields.io/badge/v0.15.1-168B75?style=flat-square) | — |
+| [`gillbates-speedtest`](https://gill-bates.github.io/python-wheels/simple/gillbates-speedtest/) | ![v0.16.3](https://img.shields.io/badge/v0.16.3-168B75?style=flat-square) | — |
+| [`gillbates-sqlite-toolkit`](https://gill-bates.github.io/python-wheels/simple/gillbates-sqlite-toolkit/) | ![v0.6.6](https://img.shields.io/badge/v0.6.6-168B75?style=flat-square) | — |
+| [`gillbates-tsdb-sqlite`](https://gill-bates.github.io/python-wheels/simple/gillbates-tsdb-sqlite/) | ![v0.2.9](https://img.shields.io/badge/v0.2.9-168B75?style=flat-square) | — |
+| [`gillbates-watchdog`](https://gill-bates.github.io/python-wheels/simple/gillbates-watchdog/) | ![v0.2.2](https://img.shields.io/badge/v0.2.2-168B75?style=flat-square) | — |
 <!-- PACKAGES:END -->
 
 ## Usage

@@ -131,3 +131,22 @@ def test_build_site_renders_only_retained_versions(tmp_path):
     assert "1.0.0" not in html
     for version in ("1.0.1", "1.0.2", "1.0.3", "1.0.4", "1.0.5"):
         assert version in html
+
+
+def test_retention_keeps_previous_python_abi_builds_separately():
+    inventory = []
+    for version in ("0.1.0", "0.2.0"):
+        inventory += make_release("gillbates-demo", version)
+    for version in ("1.0.0", "1.0.1", "1.0.2", "1.0.3", "1.0.4", "1.0.5"):
+        for item in make_release("gillbates-demo", version):
+            item["filename"] = item["filename"].replace("cp314-cp314", "cp315-cp315")
+            item["url"] = item["url"].replace("cp314-cp314", "cp315-cp315")
+            inventory.append(item)
+    kept, pruned = retention.partition_inventory(inventory)
+    assert len(pruned) == 2
+    assert all(
+        "cp315-cp315" in str(item["filename"]) and "1.0.0" in str(item["filename"])
+        for item in pruned
+    )
+    assert sum("cp314-cp314" in str(item["filename"]) for item in kept) == 4
+    assert sum("cp315-cp315" in str(item["filename"]) for item in kept) == 10

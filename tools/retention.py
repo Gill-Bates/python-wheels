@@ -53,8 +53,10 @@ def partition_inventory(
     """Split inventory items into (kept, pruned), keeping the newest `keep` versions per package."""
     if keep < 1:
         raise ValueError("keep must be at least 1")
-    versions_by_package: dict[str, set[tuple[int, int, int]]] = {}
-    parsed_items: list[tuple[dict[str, object], str, tuple[int, int, int]]] = []
+    versions_by_stream: dict[tuple[str, str], set[tuple[int, int, int]]] = {}
+    parsed_items: list[
+        tuple[dict[str, object], tuple[str, str], tuple[int, int, int]]
+    ] = []
     for item in inventory:
         name = generate_index.normalize(item.get("name"))
         filename = item.get("filename")
@@ -63,17 +65,18 @@ def partition_inventory(
         match = generate_index.RELEASE_WHEEL.fullmatch(filename)
         if match is None:
             raise ValueError(f"unsupported wheel filename: {filename!r}")
+        stream = (name, match["abi"])
         key = version_key(match["version"])
-        versions_by_package.setdefault(name, set()).add(key)
-        parsed_items.append((item, name, key))
+        versions_by_stream.setdefault(stream, set()).add(key)
+        parsed_items.append((item, stream, key))
 
     kept_versions = {
-        name: set(sorted(keys, reverse=True)[:keep])
-        for name, keys in versions_by_package.items()
+        stream: set(sorted(keys, reverse=True)[:keep])
+        for stream, keys in versions_by_stream.items()
     }
     kept, pruned = [], []
-    for item, name, key in parsed_items:
-        (kept if key in kept_versions[name] else pruned).append(item)
+    for item, stream, key in parsed_items:
+        (kept if key in kept_versions[stream] else pruned).append(item)
     return kept, pruned
 
 

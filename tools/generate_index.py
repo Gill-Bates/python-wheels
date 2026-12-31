@@ -20,7 +20,7 @@ FILENAME = re.compile(
 DIGEST = re.compile(r"[0-9a-f]{64}\Z")
 RELEASE_WHEEL = re.compile(
     r"(?P<name>[A-Za-z0-9_]+)-(?P<version>[0-9]+\.[0-9]+\.[0-9]+)-"
-    r"cp314-cp314-manylinux_2_28_(?P<arch>x86_64|aarch64)\.whl\Z"
+    r"(?P<abi>cp3[0-9]+)-(?P=abi)-manylinux_2_28_(?P<arch>x86_64|aarch64)\.whl\Z"
 )
 ARCHITECTURES = frozenset({"x86_64", "aarch64"})
 
@@ -73,7 +73,7 @@ def render(inventory: object) -> dict[str, str]:
         wheel = RELEASE_WHEEL.fullmatch(filename)
         if wheel is None:
             raise ValueError("wheel is not a supported cp314 manylinux_2_28 release")
-        release = releases.setdefault((name, wheel["version"]), set())
+        release = releases.setdefault((name, wheel["abi"], wheel["version"]), set())
         if wheel["arch"] in release:
             raise ValueError("duplicate architecture for package version")
         release.add(wheel["arch"])

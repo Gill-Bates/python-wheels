@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-cp314-3776AB?logo=python&logoColor=white" alt="Python cp314">
-  <img src="https://img.shields.io/badge/Platform-manylinux__2__28%20x86__64%20%7C%20aarch64-lightgrey?logo=linux&logoColor=white" alt="Platform">
+  <img src="https://img.shields.io/badge/Platform-linux%2Famd64%20%7C%20linux%2Farm64-lightgrey?logo=linux&logoColor=white" alt="Supported Platforms">
 </p>
 <p align="center">
   <a href="https://gill-bates.github.io/python-wheels/simple/"><img src="https://img.shields.io/badge/PEP%20503%20Index-168B75?style=for-the-badge&logo=pypi&logoColor=white" alt="PEP 503 Index"></a>
@@ -14,7 +14,7 @@
 Consume-only wheel store populated automatically by the private release pipeline (`ci-<run_id>` GitHub Release assets). Git history holds only `inventory.json`, the index generator and the retention workflow.
 
 - **Index URL:** `https://gill-bates.github.io/python-wheels/simple/`
-- **Retention:** Automatic — latest **5 versions** per package (newest + 4 previous); publishing a 6th prunes the oldest from the index, `inventory.json` and releases.
+- **Retention:** Automatic — latest **5 versions** per package and Python ABI (newest + 4 previous); publishing a 6th prunes the oldest of that ABI, leaving older ABIs untouched.
 
 ## Packages
 

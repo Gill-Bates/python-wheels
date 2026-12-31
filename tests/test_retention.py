@@ -1,3 +1,9 @@
+#!/usr/bin/env python3
+#
+# tests/test_retention.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Tests for automatic FIFO retention (latest 5 versions per package)."""
 
 import json

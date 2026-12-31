@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+#
+# tools/retention.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Enforce automatic FIFO retention for the wheel inventory and GitHub Release assets.
 
 Policy: keep the newest KEEP_VERSIONS (5 = latest + 4 previous) semantic versions per

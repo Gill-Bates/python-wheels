@@ -1,3 +1,9 @@
+#!/usr/bin/env python3
+#
+# tests/test_generate_index.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Tests for the offline simple-index renderer."""
 
 import copy

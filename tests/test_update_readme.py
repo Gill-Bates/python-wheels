@@ -1,3 +1,9 @@
+#!/usr/bin/env python3
+#
+# tests/test_update_readme.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Tests for automatic README package table generation."""
 
 import pytest

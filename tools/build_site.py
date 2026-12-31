@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+#
+# tools/build_site.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Render the complete GitHub Pages directory from inventory.json."""
 
 from __future__ import annotations

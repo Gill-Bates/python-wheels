@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+#
+# tools/generate_index.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Render a PEP 503 index from a complete, approved inventory read from standard input.
 
 Each JSON array item has name, filename, url, sha256, requires_python, and optional

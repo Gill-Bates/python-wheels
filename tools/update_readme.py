@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+#
+# tools/update_readme.py
+# Copyright (C) 2026 Gill-Bates http://github.com/Gill-Bates
+#
+
 """Render the available packages table in README.md from inventory.json.
 
 Only the content between <!-- PACKAGES:START --> and <!-- PACKAGES:END --> is replaced,

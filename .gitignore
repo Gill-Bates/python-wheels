@@ -1,4 +1,34 @@
+# Python bytecode and caches
 __pycache__/
-_site/
+*.py[cod]
 .pytest_cache/
 .ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and coverage reports
+.coverage
+.coverage.*
+coverage.xml
+
+# Secrets and local configuration
+.env
+.env.*
+
+# Build output and wheel-policy guards (wheels must never enter Git history)
+_site/
+*.whl
+*.json.tmp
+
+# Local agent tooling
+.agents/
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*:Zone.Identifier

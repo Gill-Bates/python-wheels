@@ -16,6 +16,38 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_acme_client-0.1.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-acme-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "75ce4e6d83ca981ec82779d85f7d7c1a34012fb334f4bc1f44e2106d8af674d6",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_acme_client-0.1.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_acme_client-0.1.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-acme-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "806d1f7b06a3018a44efa71d7610481a5a285a2956b822cc22865cee1b458f44",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_acme_client-0.1.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_auth_toolkit-0.3.10-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-auth-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "ce3a92d395bd5c547b663758c0bb823306c1f61607200da24137f97e1d775469",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_auth_toolkit-0.3.10-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_auth_toolkit-0.3.10-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-auth-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "fd162431b4b454bdcdef523dc7927f1a7fd89b6697214952eeca52cd4596b218",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_auth_toolkit-0.3.10-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_auth_toolkit-0.3.9-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-auth-toolkit",
     "requires_python": "<3.15,>=3.14",
@@ -48,6 +80,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_caddy2_client-0.2.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-caddy2-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "9ac58902c77f26cd774c3c5459f7698a91ee7f5bf269903ce21fd7f806d1b311",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_caddy2_client-0.2.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_caddy2_client-0.2.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-caddy2-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "450b74841ee043b11512b76a11f57040ad76833c101187977b36437553aedd81",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_caddy2_client-0.2.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_ci_toolkit-0.2.1-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-ci-toolkit",
     "requires_python": "<3.15,>=3.14",
@@ -61,6 +109,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "fa43182a9ca01aa2af9de747afd7999d5cf1392e6f1a4fd77a25549c2a7b5a0e",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_ci_toolkit-0.2.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_ci_toolkit-0.2.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-ci-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "adfe06e04e1edbf3cb9bacd24bfda8860e2aee6202ad1e8bcbee45ca6bf067bf",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_ci_toolkit-0.2.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_ci_toolkit-0.2.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-ci-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "e96ee1cc6dd7f55216ba453dea1df7672b3d789505902559c96bde6ce88ca11b",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_ci_toolkit-0.2.2-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -80,6 +144,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_country_flags-0.6.5-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-country-flags",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "7abcb7462d4e9a8e850bde3ec8f77d0e1df2f005b4d5137fcf0ede01fa2e327f",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_country_flags-0.6.5-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_country_flags-0.6.5-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-country-flags",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "e125bb48011eb0f5391464a780259a7e18b68cdc5d25bdfb5d28d29fd1f3fa46",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_country_flags-0.6.5-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_crowdsec_lapi_client-0.4.2-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-crowdsec-lapi-client",
     "requires_python": "<3.15,>=3.14",
@@ -93,6 +173,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "bb1b34aed658c30b07a28c5f100345b2eab61a5222ff8dbd0210a00887a129ab",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_crowdsec_lapi_client-0.4.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_crowdsec_lapi_client-0.4.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-crowdsec-lapi-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "2be0c71bc6520293af162cc3513861d12d6643cdb3ef8d4b8eb824566dcfd53c",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_crowdsec_lapi_client-0.4.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_crowdsec_lapi_client-0.4.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-crowdsec-lapi-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "c7ecacb749f857be62c0f99a7d29c2eeffd3a0f8f75ea16076e071b3daaff0af",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_crowdsec_lapi_client-0.4.3-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -112,6 +208,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_fritzbox_client-0.6.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-fritzbox-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "ed5a844b08f6a2e20cc86369ae54edfc6254b7a0e06ab903d9479a7832f869de",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_fritzbox_client-0.6.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_fritzbox_client-0.6.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-fritzbox-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "071866bd0eb4cb041495cad1b863d0cb54f8984b2a732717917ab23aa8f14173",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_fritzbox_client-0.6.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_geoip-0.17.1-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-geoip",
     "requires_python": "<3.15,>=3.14",
@@ -125,6 +237,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "fc204088c31747ea9f0e31c410200a94d9666962582f4993834b384cfe350966",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_geoip-0.17.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_geoip-0.17.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-geoip",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "8c89471d0ce94f8909a4a568f824cc24beb8c7181b5d2a5ad93e531988e8789b",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_geoip-0.17.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_geoip-0.17.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-geoip",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "b916099999fa14cb777ec8c884d937f88c6485429ac70bbe0fd4a468a53f7710",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_geoip-0.17.2-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -144,6 +272,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_github_release_checker-0.3.7-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-github-release-checker",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "28694ba407a7a306151306858dd1d733d90eebadaf2d1bb5c2488cced7dfc4f6",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_github_release_checker-0.3.7-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_github_release_checker-0.3.7-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-github-release-checker",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "eb7a779baf13162c681fa27f183875808b235e916d051c8dcaf21c7222df51f8",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_github_release_checker-0.3.7-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_hardware_governor-0.1.1-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-hardware-governor",
     "requires_python": "<3.15,>=3.14",
@@ -157,6 +301,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "5471f93616573148a06215e52a7342238f81eddaa4c1b39453d0454110690a1c",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_hardware_governor-0.1.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_hardware_governor-0.1.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-hardware-governor",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "bca3cfd8509c647d3ca859226a684fdd1613a3c75e081207cdc1b88fda85b225",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_hardware_governor-0.1.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_hardware_governor-0.1.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-hardware-governor",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "4a7659c796e6a07df13f4e527db881003ffa1caf97d5e70606cd0a898e09c90e",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_hardware_governor-0.1.2-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -176,6 +336,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_influxdb_client-0.18.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-influxdb-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "e249faf32caab4f2ad012c2da85db655db0eb5e76a4ffc60a5289847ecd52bed",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_influxdb_client-0.18.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_influxdb_client-0.18.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-influxdb-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "0673fba56cc27b8a8b7d3bfa25ec6896a3b633d69ccddd19a45ba063ea16dc28",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_influxdb_client-0.18.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_lalal_ai-0.1.3-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-lalal-ai",
     "requires_python": "<3.15,>=3.14",
@@ -189,6 +365,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "3d6751f1237d04f6ea34615f7bfb51baeed0fc12dd0f96c836632234b63477dd",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_lalal_ai-0.1.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_lalal_ai-0.1.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-lalal-ai",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "ca88bf89805ca1ba1ef32bdfb6e4773ed4733119260aa37f95ee7819443ff287",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_lalal_ai-0.1.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_lalal_ai-0.1.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-lalal-ai",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "ec1df61743eb8527e601e1ff4260776725b4a25344dccb5a423fa26f98627904",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_lalal_ai-0.1.4-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -208,6 +400,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_logging-0.18.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-logging",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "fbbb405050b8b17460cad62bf1008979f52f03ace842c4626f67b5e0e98a9906",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_logging-0.18.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_logging-0.18.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-logging",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "7b2fdef11c450339f56381c542b1bfa6d45cc1f46fe1cdec61a19ac905ca9b14",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_logging-0.18.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_public_ip-0.14.3-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-public-ip",
     "requires_python": "<3.15,>=3.14",
@@ -221,6 +429,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "6ebe9a388dd76c67ba1cb9255f649e29be8436c002a4d594abc7cf37884c3c08",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_public_ip-0.14.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_public_ip-0.14.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-public-ip",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "474223422bf4b25714e68f27d8985dbf309dc053da8af1138f4bcb0409bb2755",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_public_ip-0.14.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_public_ip-0.14.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-public-ip",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "63fcc1a0b227d760cdc3da6790b2077c44c6019647a9a64f3b0694507b7f36da",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_public_ip-0.14.4-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -240,6 +464,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_questdb_client-0.22.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-questdb-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "513db1ade8772631c2bdd2bd0073fed475a5e8ec9b97d2c3907a7a53b6988ee9",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_questdb_client-0.22.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_questdb_client-0.22.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-questdb-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "4594cdedbbc785ddde3710aed8356cac85aa2d1738075c8ab95b26a57216c766",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_questdb_client-0.22.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_rct_history-0.5.2-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-rct-history",
     "requires_python": "<3.15,>=3.14",
@@ -256,6 +496,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_rct_history-0.5.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-rct-history",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "9d76482654de297912f732d0c1458c5a96bd60c7c24f8055880bc604e915582a",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_rct_history-0.5.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_rct_history-0.5.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-rct-history",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "6957c64189b7407d4b76efff95543cf4ed880f66786d403e2b64df907c36b5df",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_rct_history-0.5.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_rct_protocol-0.7.3-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-rct-protocol",
     "requires_python": "<3.15,>=3.14",
@@ -269,6 +525,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "0b640b1a2e0e7da7807841007c3b6b3c1fc304d8dc8ae5812029e9375ab2bb15",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_rct_protocol-0.7.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_rct_protocol-0.7.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-rct-protocol",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "2dbc3ddeac657240b88f7d13c7fb7ceaaf1ec5fe24ca9dd54ea9418f0e863742",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_rct_protocol-0.7.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_rct_protocol-0.7.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-rct-protocol",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "7ddefa51082694b4d8a4e7dc5323593e486473c389257e8837379cfa63bb7682",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_rct_protocol-0.7.4-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -304,6 +576,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_smtp_client-0.15.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-smtp-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "37e1ca126507c9b9282f3e2860979c328f015675903f21a7696d30464943e402",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_smtp_client-0.15.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_smtp_client-0.15.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-smtp-client",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "de50164a3e8d25007189207c76a8e2baaeb1aec2ff5d4a3eee9758e638719a26",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_smtp_client-0.15.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_speedtest-0.16.3-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-speedtest",
     "requires_python": "<3.15,>=3.14",
@@ -320,6 +608,22 @@
     "yanked": null
   },
   {
+    "filename": "gillbates_speedtest-0.16.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-speedtest",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "983949dea1297b7d0157fd5ed21e1d6e97ec806d30fb4de0428bae0e209d5b72",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_speedtest-0.16.4-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_speedtest-0.16.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-speedtest",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "e5512309c055917cbda39fd99b0d44433e08cb752ea0de8a86a247163ea67817",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_speedtest-0.16.4-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
     "filename": "gillbates_sqlite_toolkit-0.6.6-cp314-cp314-manylinux_2_28_aarch64.whl",
     "name": "gillbates-sqlite-toolkit",
     "requires_python": "<3.15,>=3.14",
@@ -333,6 +637,38 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "1860f4af575fd5bd00b42a3775296f50f9599344d14b16c1d9a2d927898d3a3c",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_sqlite_toolkit-0.6.6-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_sqlite_toolkit-0.6.7-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-sqlite-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "007d5c990f81846ae27ffeb52affadbffa08d190d6089fdd9ccc178b032c6a45",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_sqlite_toolkit-0.6.7-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_sqlite_toolkit-0.6.7-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-sqlite-toolkit",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "a2f7dd492f31d6fb0a101c0bf7a23fdfcba893d206e41a6e367a852e1924b3f5",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_sqlite_toolkit-0.6.7-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_tsdb_sqlite-0.2.10-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-tsdb-sqlite",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "c86df588d708da73fbcbac67925535ca85844a397d31c475134d4e8cbbdd9d03",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_tsdb_sqlite-0.2.10-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_tsdb_sqlite-0.2.10-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-tsdb-sqlite",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "96618dc82f236de2307c8664546797e5a2e2bed5fdbe4d94e8179bbb4e5b7e6b",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_tsdb_sqlite-0.2.10-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   },
   {
@@ -365,6 +701,22 @@
     "requires_python": "<3.15,>=3.14",
     "sha256": "af42275724d859817465218ab5579761159d970e0e2fe99baa836950cc77c54f",
     "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-52996557110/gillbates_watchdog-0.2.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_watchdog-0.2.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "name": "gillbates-watchdog",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "8c006a1b4c9681fcb12d5ca212e26c5967ddc7311adac438cfaaebb6372247fa",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_watchdog-0.2.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": null
+  },
+  {
+    "filename": "gillbates_watchdog-0.2.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "name": "gillbates-watchdog",
+    "requires_python": "<3.15,>=3.14",
+    "sha256": "06c5b4b16de98c03a3769d173f280ebc95d283a1f8ef6d893a5489944be10d89",
+    "url": "https://github.com/Gill-Bates/python-wheels/releases/download/ci-53072957707/gillbates_watchdog-0.2.3-cp314-cp314-manylinux_2_28_x86_64.whl",
     "yanked": null
   }
 ]
